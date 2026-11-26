@@ -14,7 +14,7 @@ A Python-based humanitarian logistics route planner that compares Dijkstra's alg
 - Evaluation and testing: Abdelali
 
 ## Status
-Project under development.
+Project is complete.
 
 
 ----------------------
